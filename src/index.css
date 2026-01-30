@@ -1,0 +1,63 @@
+/* Reset / base */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+/* Background */
+body {
+  position: relative;
+  background-image: url("./glassesImage/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Black overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* 👈 adjust darkness */
+  z-index: -1;
+}
+
+.model-preview {
+  overflow: hidden;
+}
+
+/* Glasses on face */
+.glasses-overlay {
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+/* Info panel */
+.glasses-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 50px 16px;
+  background-color: rgba(255, 255, 255, 0.75);
+}
+
+.glasses-info p {
+  color: #000;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
